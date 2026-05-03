@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Voca</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main id="root">
+      <header>
+        <h1>Voca</h1>
+      </header>
+
+      <section id="loading" hidden>
+        <p class="muted">Loading…</p>
+      </section>
+
+      <section id="signed-out" hidden>
+        <p class="muted">
+          Sign in with the same email + password you use in the Voca app.
+        </p>
+        <form id="signin-form">
+          <label>
+            <span>Email</span>
+            <input
+              id="email"
+              type="email"
+              autocomplete="username"
+              required
+              autofocus
+            />
+          </label>
+          <label>
+            <span>Password</span>
+            <input
+              id="password"
+              type="password"
+              autocomplete="current-password"
+              required
+            />
+          </label>
+          <button type="submit" id="signin-button">Sign in</button>
+          <p class="error" id="signin-error" hidden></p>
+        </form>
+      </section>
+
+      <section id="signed-in" hidden>
+        <p>
+          Signed in as <strong id="user-email"></strong>
+        </p>
+        <form id="add-form">
+          <label>
+            <span>Add a word</span>
+            <input
+              id="add-input"
+              type="text"
+              autocomplete="off"
+              autocapitalize="off"
+              spellcheck="false"
+              maxlength="64"
+              placeholder="serendipity"
+              required
+            />
+          </label>
+          <button type="submit" id="add-button">Add to Voca</button>
+          <p class="status" id="add-status" hidden></p>
+        </form>
+        <p class="muted">
+          Or highlight a word on any page → right-click → <em>Add "…" to
+          Voca</em>.
+        </p>
+        <button id="signout-button" type="button" class="ghost">
+          Sign out
+        </button>
+      </section>
+    </main>
+
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>

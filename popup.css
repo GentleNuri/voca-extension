@@ -1,0 +1,140 @@
+:root {
+  --bg: #faf7f2;
+  --surface: #ffffff;
+  --text: #2b2a28;
+  --muted: #7a7773;
+  --accent: #e8a87c;
+  --accent-hover: #d8966a;
+  --border: #ece8e1;
+  --error: #c45a5a;
+  --success: #5b8c5a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Nunito', 'Segoe UI', system-ui,
+    sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+main {
+  width: 280px;
+  padding: 16px;
+}
+
+header h1 {
+  font-size: 18px;
+  font-weight: 700;
+  margin: 0 0 12px;
+}
+
+p {
+  margin: 0 0 12px;
+}
+
+p.muted {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+p.error {
+  color: var(--error);
+  font-size: 13px;
+  margin-top: 8px;
+}
+
+p.status {
+  font-size: 13px;
+  margin: 8px 0 0;
+}
+
+p.status.success {
+  color: var(--success);
+}
+
+p.status.error {
+  color: var(--error);
+}
+
+#add-form {
+  margin: 12px 0 14px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+}
+
+label {
+  display: block;
+  margin-bottom: 10px;
+}
+
+label span {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--muted);
+  margin-bottom: 4px;
+}
+
+input {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--text);
+  font-size: 14px;
+  font-family: inherit;
+}
+
+input:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+  border-color: transparent;
+}
+
+button {
+  width: 100%;
+  padding: 9px 12px;
+  border: none;
+  border-radius: 8px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+  margin-top: 4px;
+}
+
+button:hover:not(:disabled) {
+  background: var(--accent-hover);
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+button.ghost {
+  background: transparent;
+  color: var(--muted);
+  border: 1px solid var(--border);
+}
+
+button.ghost:hover:not(:disabled) {
+  background: var(--surface);
+  color: var(--text);
+}
+
+strong {
+  color: var(--text);
+}
